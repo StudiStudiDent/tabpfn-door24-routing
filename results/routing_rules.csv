@@ -1,0 +1,110 @@
+set,kind,rule,n,mean_regret,mean_norm_regret,mean_norm_score,mean_score,n_native,mean_tokens_per_dataset,tokens_basis,label,note
+heldout13,classification,R_emb,5,0.006923,0.053538,0.946462,0.902503,0.000000,12000.000000,all billed,confirmatory descriptives,
+heldout13,classification,R_mod,5,0.001065,0.006453,0.993547,0.908361,5.000000,13603.900000,all billed,confirmatory descriptives,
+heldout13,classification,R_stump,5,0.003308,0.041649,0.958351,0.906119,4.000000,13263.500000,all billed,confirmatory descriptives,
+heldout13,classification,R_oracle,5,0.000000,0.000000,1.000000,0.909426,3.000000,12985.800000,all billed,confirmatory descriptives,R_oracle needs both arms run: its token column shows only the chosen arm
+heldout13,regression,R_emb,8,0.041403,0.208532,0.697098,0.704232,0.000000,12000.000000,all billed,confirmatory descriptives,
+heldout13,regression,R_mod,8,0.003151,0.012039,0.893591,0.742483,8.000000,14430.000000,all billed,confirmatory descriptives,
+heldout13,regression,R_stump,8,0.003151,0.012039,0.893591,0.742483,8.000000,14430.000000,all billed,confirmatory descriptives,
+heldout13,regression,R_oracle,8,0.000000,0.000000,0.905630,0.745635,7.000000,14355.125000,all billed,confirmatory descriptives,R_oracle needs both arms run: its token column shows only the chosen arm
+heldout13,pooled_normalised,R_emb,13,,0.148919,0.793007,,0.000000,12000.000000,all billed,exploratory,
+heldout13,pooled_normalised,R_mod,13,,0.009891,0.932035,,13.000000,14112.269231,all billed,exploratory,
+heldout13,pooled_normalised,R_stump,13,,0.023428,0.918499,,12.000000,13981.346154,all billed,exploratory,
+heldout13,pooled_normalised,R_oracle,13,,0.000000,0.941926,,10.000000,13828.461538,all billed,exploratory,R_oracle needs both arms run: its token column shows only the chosen arm
+heldout13_no_scimago_RT,classification,R_emb,5,0.006923,0.053538,0.946462,0.902503,0.000000,12000.000000,all billed,exploratory,
+heldout13_no_scimago_RT,classification,R_mod,5,0.001065,0.006453,0.993547,0.908361,5.000000,13603.900000,all billed,exploratory,
+heldout13_no_scimago_RT,classification,R_stump,5,0.003308,0.041649,0.958351,0.906119,4.000000,13263.500000,all billed,exploratory,
+heldout13_no_scimago_RT,classification,R_oracle,5,0.000000,0.000000,1.000000,0.909426,3.000000,12985.800000,all billed,exploratory,R_oracle needs both arms run: its token column shows only the chosen arm
+heldout13_no_scimago_RT,regression,R_emb,6,0.032331,0.177550,0.696623,0.711452,0.000000,12000.000000,all billed,exploratory,
+heldout13_no_scimago_RT,regression,R_mod,6,0.004202,0.016053,0.858121,0.739581,6.000000,14240.916667,all billed,exploratory,
+heldout13_no_scimago_RT,regression,R_stump,6,0.004202,0.016053,0.858121,0.739581,6.000000,14240.916667,all billed,exploratory,
+heldout13_no_scimago_RT,regression,R_oracle,6,0.000000,0.000000,0.874174,0.743783,5.000000,14141.083333,all billed,exploratory,R_oracle needs both arms run: its token column shows only the chosen arm
+heldout13_no_scimago_RT,pooled_normalised,R_emb,11,,0.121181,0.810186,,0.000000,12000.000000,all billed,exploratory,
+heldout13_no_scimago_RT,pooled_normalised,R_mod,11,,0.011689,0.919678,,11.000000,13951.363636,all billed,exploratory,
+heldout13_no_scimago_RT,pooled_normalised,R_stump,11,,0.027687,0.903680,,10.000000,13796.636364,all billed,exploratory,
+heldout13_no_scimago_RT,pooled_normalised,R_oracle,11,,0.000000,0.931367,,8.000000,13615.954545,all billed,exploratory,R_oracle needs both arms run: its token column shows only the chosen arm
+all19,classification,R_emb,9,0.013849,0.130151,0.869849,0.879424,0.000000,12000.000000,incl. 6 imputed native costs,exploratory,
+all19,classification,R_mod,9,0.000592,0.003585,0.996415,0.892681,9.000000,13829.841880,incl. 6 imputed native costs,exploratory,
+all19,classification,R_stump,9,0.003951,0.051410,0.948590,0.889321,7.000000,13406.034188,incl. 6 imputed native costs,exploratory,
+all19,classification,R_oracle,9,0.000000,0.000000,1.000000,0.893273,7.000000,13486.452991,incl. 6 imputed native costs,exploratory,R_oracle needs both arms run: its token column shows only the chosen arm
+all19,regression,R_emb,10,0.049143,0.208602,0.715902,0.655735,0.000000,12000.000000,incl. 6 imputed native costs,exploratory,
+all19,regression,R_mod,10,0.002521,0.009632,0.914873,0.702357,10.000000,14366.453846,incl. 6 imputed native costs,exploratory,
+all19,regression,R_stump,10,0.002521,0.009632,0.914873,0.702357,10.000000,14366.453846,incl. 6 imputed native costs,exploratory,
+all19,regression,R_oracle,10,0.000000,0.000000,0.924504,0.704878,9.000000,14306.553846,incl. 6 imputed native costs,exploratory,R_oracle needs both arms run: its token column shows only the chosen arm
+all19,pooled_normalised,R_emb,19,,0.171441,0.788824,,0.000000,12000.000000,incl. 6 imputed native costs,exploratory,
+all19,pooled_normalised,R_mod,19,,0.006767,0.953498,,19.000000,14112.269231,incl. 6 imputed native costs,exploratory,
+all19,pooled_normalised,R_stump,19,,0.029421,0.930844,,17.000000,13911.518219,incl. 6 imputed native costs,exploratory,
+all19,pooled_normalised,R_oracle,19,,0.000000,0.960265,,16.000000,13918.085020,incl. 6 imputed native costs,exploratory,R_oracle needs both arms run: its token column shows only the chosen arm
+all19_no_scimago_RT,classification,R_emb,9,0.013849,0.130151,0.869849,0.879424,0.000000,12000.000000,incl. 6 imputed native costs,exploratory,
+all19_no_scimago_RT,classification,R_mod,9,0.000592,0.003585,0.996415,0.892681,9.000000,13829.841880,incl. 6 imputed native costs,exploratory,
+all19_no_scimago_RT,classification,R_stump,9,0.003951,0.051410,0.948590,0.889321,7.000000,13406.034188,incl. 6 imputed native costs,exploratory,
+all19_no_scimago_RT,classification,R_oracle,9,0.000000,0.000000,1.000000,0.893273,7.000000,13486.452991,incl. 6 imputed native costs,exploratory,R_oracle needs both arms run: its token column shows only the chosen arm
+all19_no_scimago_RT,regression,R_emb,8,0.044275,0.185384,0.720247,0.649025,0.000000,12000.000000,incl. 6 imputed native costs,exploratory,
+all19_no_scimago_RT,regression,R_mod,8,0.003151,0.012039,0.893591,0.690148,8.000000,14208.754808,incl. 6 imputed native costs,exploratory,
+all19_no_scimago_RT,regression,R_stump,8,0.003151,0.012039,0.893591,0.690148,8.000000,14208.754808,incl. 6 imputed native costs,exploratory,
+all19_no_scimago_RT,regression,R_oracle,8,0.000000,0.000000,0.905630,0.693300,7.000000,14133.879808,incl. 6 imputed native costs,exploratory,R_oracle needs both arms run: its token column shows only the chosen arm
+all19_no_scimago_RT,pooled_normalised,R_emb,17,,0.156143,0.799448,,0.000000,12000.000000,incl. 6 imputed native costs,exploratory,
+all19_no_scimago_RT,pooled_normalised,R_mod,17,,0.007564,0.948027,,17.000000,14008.153846,incl. 6 imputed native costs,exploratory,
+all19_no_scimago_RT,pooled_normalised,R_stump,17,,0.032883,0.922708,,15.000000,13783.785068,incl. 6 imputed native costs,exploratory,
+all19_no_scimago_RT,pooled_normalised,R_oracle,17,,0.000000,0.955591,,14.000000,13791.124434,incl. 6 imputed native costs,exploratory,R_oracle needs both arms run: its token column shows only the chosen arm
+native_calls,,COST native call (billed),26,,,,,,14112.269231,"mean over 26 calls, runs_native2",measured,"embedding arm = 12,000 flat per call"
+heldout13,classification,R_hyb,5,-0.004997,-0.019795,1.019795,0.914423,0.000000,13419.000000,all billed (hybrid),exploratory,always native+probe+pca4; regret vs prereg 2-arm oracle (negative = hybrid beats the better of native/probe+pca4); tokens = billed
+heldout13,classification,R_oracle3,5,-0.005196,-0.022665,1.022665,0.914623,2.000000,13412.300000,incl. 6 imputed native costs,exploratory,"ceiling over {native, probe+pca4, hybrid}; regret vs prereg 2-arm oracle (<= 0); tokens show only the chosen arm"
+heldout13,classification,R_mod_vs_oracle3,5,0.006261,0.027664,,,5.000000,13603.900000,incl. 6 imputed native costs,exploratory,"regret vs the 3-arm oracle (max of native, probe+pca4, hybrid); den = max(oracle3-drop, 0.02)"
+heldout13,classification,R_emb_vs_oracle3,5,0.012120,0.074951,,,0.000000,12000.000000,"flat 12,000",exploratory,"regret vs the 3-arm oracle (max of native, probe+pca4, hybrid); den = max(oracle3-drop, 0.02)"
+heldout13,classification,R_hyb_vs_oracle3,5,0.000199,0.002870,,,0.000000,13419.000000,all billed,exploratory,"regret vs the 3-arm oracle (max of native, probe+pca4, hybrid); den = max(oracle3-drop, 0.02)"
+heldout13,regression,R_hyb,8,-0.002476,-0.021333,0.926963,0.748111,0.000000,14480.187500,all billed (hybrid),exploratory,always native+probe+pca4; regret vs prereg 2-arm oracle (negative = hybrid beats the better of native/probe+pca4); tokens = billed
+heldout13,regression,R_oracle3,8,-0.003486,-0.029286,0.934916,0.749120,4.000000,14552.750000,incl. 6 imputed native costs,exploratory,"ceiling over {native, probe+pca4, hybrid}; regret vs prereg 2-arm oracle (<= 0); tokens show only the chosen arm"
+heldout13,regression,R_mod_vs_oracle3,8,0.006637,0.037482,,,8.000000,14430.000000,incl. 6 imputed native costs,exploratory,"regret vs the 3-arm oracle (max of native, probe+pca4, hybrid); den = max(oracle3-drop, 0.02)"
+heldout13,regression,R_emb_vs_oracle3,8,0.044888,0.230164,,,0.000000,12000.000000,"flat 12,000",exploratory,"regret vs the 3-arm oracle (max of native, probe+pca4, hybrid); den = max(oracle3-drop, 0.02)"
+heldout13,regression,R_hyb_vs_oracle3,8,0.001009,0.007954,,,0.000000,14480.187500,all billed,exploratory,"regret vs the 3-arm oracle (max of native, probe+pca4, hybrid); den = max(oracle3-drop, 0.02)"
+heldout13,pooled_normalised,R_hyb,13,,-0.020741,0.962668,,0.000000,14072.038462,all billed (hybrid),exploratory,always native+probe+pca4; regret vs prereg 2-arm oracle (negative = hybrid beats the better of native/probe+pca4); tokens = billed
+heldout13,pooled_normalised,R_oracle3,13,,-0.026740,0.968666,,6.000000,14114.115385,incl. 6 imputed native costs,exploratory,"ceiling over {native, probe+pca4, hybrid}; regret vs prereg 2-arm oracle (<= 0); tokens show only the chosen arm"
+heldout13,pooled_normalised,R_mod_vs_oracle3,13,,0.033706,,,13.000000,14112.269231,incl. 6 imputed native costs,exploratory,"regret vs the 3-arm oracle (max of native, probe+pca4, hybrid); den = max(oracle3-drop, 0.02)"
+heldout13,pooled_normalised,R_emb_vs_oracle3,13,,0.170467,,,0.000000,12000.000000,"flat 12,000",exploratory,"regret vs the 3-arm oracle (max of native, probe+pca4, hybrid); den = max(oracle3-drop, 0.02)"
+heldout13,pooled_normalised,R_hyb_vs_oracle3,13,,0.005998,,,0.000000,14072.038462,all billed,exploratory,"regret vs the 3-arm oracle (max of native, probe+pca4, hybrid); den = max(oracle3-drop, 0.02)"
+heldout13_no_scimago_RT,classification,R_hyb,5,-0.004997,-0.019795,1.019795,0.914423,0.000000,13419.000000,all billed (hybrid),exploratory,always native+probe+pca4; regret vs prereg 2-arm oracle (negative = hybrid beats the better of native/probe+pca4); tokens = billed
+heldout13_no_scimago_RT,classification,R_oracle3,5,-0.005196,-0.022665,1.022665,0.914623,2.000000,13412.300000,incl. 6 imputed native costs,exploratory,"ceiling over {native, probe+pca4, hybrid}; regret vs prereg 2-arm oracle (<= 0); tokens show only the chosen arm"
+heldout13_no_scimago_RT,classification,R_mod_vs_oracle3,5,0.006261,0.027664,,,5.000000,13603.900000,incl. 6 imputed native costs,exploratory,"regret vs the 3-arm oracle (max of native, probe+pca4, hybrid); den = max(oracle3-drop, 0.02)"
+heldout13_no_scimago_RT,classification,R_emb_vs_oracle3,5,0.012120,0.074951,,,0.000000,12000.000000,"flat 12,000",exploratory,"regret vs the 3-arm oracle (max of native, probe+pca4, hybrid); den = max(oracle3-drop, 0.02)"
+heldout13_no_scimago_RT,classification,R_hyb_vs_oracle3,5,0.000199,0.002870,,,0.000000,13419.000000,all billed,exploratory,"regret vs the 3-arm oracle (max of native, probe+pca4, hybrid); den = max(oracle3-drop, 0.02)"
+heldout13_no_scimago_RT,regression,R_hyb,6,-0.003471,-0.031004,0.905178,0.747254,0.000000,14324.333333,all billed (hybrid),exploratory,always native+probe+pca4; regret vs prereg 2-arm oracle (negative = hybrid beats the better of native/probe+pca4); tokens = billed
+heldout13_no_scimago_RT,regression,R_oracle3,6,-0.004401,-0.038400,0.912573,0.748184,3.000000,14382.833333,incl. 6 imputed native costs,exploratory,"ceiling over {native, probe+pca4, hybrid}; regret vs prereg 2-arm oracle (<= 0); tokens show only the chosen arm"
+heldout13_no_scimago_RT,regression,R_mod_vs_oracle3,6,0.008602,0.049330,,,6.000000,14240.916667,incl. 6 imputed native costs,exploratory,"regret vs the 3-arm oracle (max of native, probe+pca4, hybrid); den = max(oracle3-drop, 0.02)"
+heldout13_no_scimago_RT,regression,R_emb_vs_oracle3,6,0.036732,0.205900,,,0.000000,12000.000000,"flat 12,000",exploratory,"regret vs the 3-arm oracle (max of native, probe+pca4, hybrid); den = max(oracle3-drop, 0.02)"
+heldout13_no_scimago_RT,regression,R_hyb_vs_oracle3,6,0.000930,0.007396,,,0.000000,14324.333333,all billed,exploratory,"regret vs the 3-arm oracle (max of native, probe+pca4, hybrid); den = max(oracle3-drop, 0.02)"
+heldout13_no_scimago_RT,pooled_normalised,R_hyb,11,,-0.025909,0.957277,,0.000000,13912.818182,all billed (hybrid),exploratory,always native+probe+pca4; regret vs prereg 2-arm oracle (negative = hybrid beats the better of native/probe+pca4); tokens = billed
+heldout13_no_scimago_RT,pooled_normalised,R_oracle3,11,,-0.031248,0.962615,,5.000000,13941.681818,incl. 6 imputed native costs,exploratory,"ceiling over {native, probe+pca4, hybrid}; regret vs prereg 2-arm oracle (<= 0); tokens show only the chosen arm"
+heldout13_no_scimago_RT,pooled_normalised,R_mod_vs_oracle3,11,,0.039482,,,11.000000,13951.363636,incl. 6 imputed native costs,exploratory,"regret vs the 3-arm oracle (max of native, probe+pca4, hybrid); den = max(oracle3-drop, 0.02)"
+heldout13_no_scimago_RT,pooled_normalised,R_emb_vs_oracle3,11,,0.146377,,,0.000000,12000.000000,"flat 12,000",exploratory,"regret vs the 3-arm oracle (max of native, probe+pca4, hybrid); den = max(oracle3-drop, 0.02)"
+heldout13_no_scimago_RT,pooled_normalised,R_hyb_vs_oracle3,11,,0.005339,,,0.000000,13912.818182,all billed,exploratory,"regret vs the 3-arm oracle (max of native, probe+pca4, hybrid); den = max(oracle3-drop, 0.02)"
+all19,classification,R_hyb,9,-0.003494,-0.019234,1.019234,0.896766,0.000000,13924.555556,all billed (hybrid),exploratory,always native+probe+pca4; regret vs prereg 2-arm oracle (negative = hybrid beats the better of native/probe+pca4); tokens = billed
+all19,classification,R_oracle3,9,-0.003604,-0.020828,1.020828,0.896877,2.000000,13920.833333,incl. 6 imputed native costs,exploratory,"ceiling over {native, probe+pca4, hybrid}; regret vs prereg 2-arm oracle (<= 0); tokens show only the chosen arm"
+all19,classification,R_mod_vs_oracle3,9,0.004196,0.023366,,,9.000000,13829.841880,incl. 6 imputed native costs,exploratory,"regret vs the 3-arm oracle (max of native, probe+pca4, hybrid); den = max(oracle3-drop, 0.02)"
+all19,classification,R_emb_vs_oracle3,9,0.017453,0.148132,,,0.000000,12000.000000,"flat 12,000",exploratory,"regret vs the 3-arm oracle (max of native, probe+pca4, hybrid); den = max(oracle3-drop, 0.02)"
+all19,classification,R_hyb_vs_oracle3,9,0.000111,0.001594,,,0.000000,13924.555556,all billed,exploratory,"regret vs the 3-arm oracle (max of native, probe+pca4, hybrid); den = max(oracle3-drop, 0.02)"
+all19,regression,R_hyb,10,-0.000261,-0.012482,0.936986,0.705139,0.000000,14613.350000,all billed (hybrid),exploratory,always native+probe+pca4; regret vs prereg 2-arm oracle (negative = hybrid beats the better of native/probe+pca4); tokens = billed
+all19,regression,R_oracle3,10,-0.002788,-0.023429,0.947933,0.707666,6.000000,14464.653846,incl. 6 imputed native costs,exploratory,"ceiling over {native, probe+pca4, hybrid}; regret vs prereg 2-arm oracle (<= 0); tokens show only the chosen arm"
+all19,regression,R_mod_vs_oracle3,10,0.005310,0.029986,,,10.000000,14366.453846,incl. 6 imputed native costs,exploratory,"regret vs the 3-arm oracle (max of native, probe+pca4, hybrid); den = max(oracle3-drop, 0.02)"
+all19,regression,R_emb_vs_oracle3,10,0.051932,0.225908,,,0.000000,12000.000000,"flat 12,000",exploratory,"regret vs the 3-arm oracle (max of native, probe+pca4, hybrid); den = max(oracle3-drop, 0.02)"
+all19,regression,R_hyb_vs_oracle3,10,0.002527,0.010947,,,0.000000,14613.350000,all billed,exploratory,"regret vs the 3-arm oracle (max of native, probe+pca4, hybrid); den = max(oracle3-drop, 0.02)"
+all19,pooled_normalised,R_hyb,19,,-0.015680,0.975945,,0.000000,14287.078947,all billed (hybrid),exploratory,always native+probe+pca4; regret vs prereg 2-arm oracle (negative = hybrid beats the better of native/probe+pca4); tokens = billed
+all19,pooled_normalised,R_oracle3,19,,-0.022197,0.982462,,8.000000,14207.054656,incl. 6 imputed native costs,exploratory,"ceiling over {native, probe+pca4, hybrid}; regret vs prereg 2-arm oracle (<= 0); tokens show only the chosen arm"
+all19,pooled_normalised,R_mod_vs_oracle3,19,,0.026850,,,19.000000,14112.269231,incl. 6 imputed native costs,exploratory,"regret vs the 3-arm oracle (max of native, probe+pca4, hybrid); den = max(oracle3-drop, 0.02)"
+all19,pooled_normalised,R_emb_vs_oracle3,19,,0.189067,,,0.000000,12000.000000,"flat 12,000",exploratory,"regret vs the 3-arm oracle (max of native, probe+pca4, hybrid); den = max(oracle3-drop, 0.02)"
+all19,pooled_normalised,R_hyb_vs_oracle3,19,,0.006517,,,0.000000,14287.078947,all billed,exploratory,"regret vs the 3-arm oracle (max of native, probe+pca4, hybrid); den = max(oracle3-drop, 0.02)"
+all19_no_scimago_RT,classification,R_hyb,9,-0.003494,-0.019234,1.019234,0.896766,0.000000,13924.555556,all billed (hybrid),exploratory,always native+probe+pca4; regret vs prereg 2-arm oracle (negative = hybrid beats the better of native/probe+pca4); tokens = billed
+all19_no_scimago_RT,classification,R_oracle3,9,-0.003604,-0.020828,1.020828,0.896877,2.000000,13920.833333,incl. 6 imputed native costs,exploratory,"ceiling over {native, probe+pca4, hybrid}; regret vs prereg 2-arm oracle (<= 0); tokens show only the chosen arm"
+all19_no_scimago_RT,classification,R_mod_vs_oracle3,9,0.004196,0.023366,,,9.000000,13829.841880,incl. 6 imputed native costs,exploratory,"regret vs the 3-arm oracle (max of native, probe+pca4, hybrid); den = max(oracle3-drop, 0.02)"
+all19_no_scimago_RT,classification,R_emb_vs_oracle3,9,0.017453,0.148132,,,0.000000,12000.000000,"flat 12,000",exploratory,"regret vs the 3-arm oracle (max of native, probe+pca4, hybrid); den = max(oracle3-drop, 0.02)"
+all19_no_scimago_RT,classification,R_hyb_vs_oracle3,9,0.000111,0.001594,,,0.000000,13924.555556,all billed,exploratory,"regret vs the 3-arm oracle (max of native, probe+pca4, hybrid); den = max(oracle3-drop, 0.02)"
+all19_no_scimago_RT,regression,R_hyb,8,-0.000453,-0.017523,0.923153,0.693753,0.000000,14529.750000,all billed (hybrid),exploratory,always native+probe+pca4; regret vs prereg 2-arm oracle (negative = hybrid beats the better of native/probe+pca4); tokens = billed
+all19_no_scimago_RT,regression,R_oracle3,8,-0.003300,-0.028800,0.934430,0.696600,5.000000,14315.192308,incl. 6 imputed native costs,exploratory,"ceiling over {native, probe+pca4, hybrid}; regret vs prereg 2-arm oracle (<= 0); tokens show only the chosen arm"
+all19_no_scimago_RT,regression,R_mod_vs_oracle3,8,0.006452,0.036998,,,8.000000,14208.754808,incl. 6 imputed native costs,exploratory,"regret vs the 3-arm oracle (max of native, probe+pca4, hybrid); den = max(oracle3-drop, 0.02)"
+all19_no_scimago_RT,regression,R_emb_vs_oracle3,8,0.047575,0.206645,,,0.000000,12000.000000,"flat 12,000",exploratory,"regret vs the 3-arm oracle (max of native, probe+pca4, hybrid); den = max(oracle3-drop, 0.02)"
+all19_no_scimago_RT,regression,R_hyb_vs_oracle3,8,0.002847,0.011277,,,0.000000,14529.750000,all billed,exploratory,"regret vs the 3-arm oracle (max of native, probe+pca4, hybrid); den = max(oracle3-drop, 0.02)"
+all19_no_scimago_RT,pooled_normalised,R_hyb,17,,-0.018429,0.974019,,0.000000,14209.352941,all billed (hybrid),exploratory,always native+probe+pca4; regret vs prereg 2-arm oracle (negative = hybrid beats the better of native/probe+pca4); tokens = billed
+all19_no_scimago_RT,pooled_normalised,R_oracle3,17,,-0.024580,0.980170,,7.000000,14106.414027,incl. 6 imputed native costs,exploratory,"ceiling over {native, probe+pca4, hybrid}; regret vs prereg 2-arm oracle (<= 0); tokens show only the chosen arm"
+all19_no_scimago_RT,pooled_normalised,R_mod_vs_oracle3,17,,0.029781,,,17.000000,14008.153846,incl. 6 imputed native costs,exploratory,"regret vs the 3-arm oracle (max of native, probe+pca4, hybrid); den = max(oracle3-drop, 0.02)"
+all19_no_scimago_RT,pooled_normalised,R_emb_vs_oracle3,17,,0.175668,,,0.000000,12000.000000,"flat 12,000",exploratory,"regret vs the 3-arm oracle (max of native, probe+pca4, hybrid); den = max(oracle3-drop, 0.02)"
+all19_no_scimago_RT,pooled_normalised,R_hyb_vs_oracle3,17,,0.006151,,,0.000000,14209.352941,all billed,exploratory,"regret vs the 3-arm oracle (max of native, probe+pca4, hybrid); den = max(oracle3-drop, 0.02)"

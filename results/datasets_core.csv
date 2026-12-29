@@ -1,0 +1,41 @@
+id,repo,modality,task,n_train,n_test,n_cols,rich_text,rich_img,n_tab,n_classes,min_class,emb_dim,secs,error
+BIN_IMAGE_CELEB_ATTRACTIVENESS,core-img-cls-celeb-attractiveness,image,BINARY,10000.0,5000.0,40.0,[],['image_id'],39.0,2.0,4885.0,384.0,5.8,
+BIN_IMAGE_HATEFUL_MEME,core-img-cls-hateful-meme,image,BINARY,6000.0,3000.0,21.0,[],['img'],20.0,2.0,2200.0,384.0,2.9,
+BIN_IMAGE_MAMMOGRAPHY_CMMD,core-img-cls-mammography-cmmd,image,BINARY,3468.0,1734.0,5.0,[],['Path'],4.0,2.0,738.0,384.0,2.2,
+MUL_IMAGE_CBIS_DDSM,core-img-cls-cbis-ddsm,image,MULTICLASS,1130.0,566.0,9.0,[],['image file path'],8.0,4.0,102.0,384.0,2.1,
+MUL_IMAGE_CHEXPERT,core-img-cls-chexpert,image,MULTICLASS,10000.0,5000.0,18.0,[],['X-Ray Image'],17.0,3.0,1741.0,384.0,4.6,
+MUL_IMAGE_CSGO_SKIN_PRICE,,image-text,,,,,,,,,,,,"AttributeError(""'NoneType' object has no attribute 'train'"")"
+MUL_IMAGE_FLOWER_BOUQUETS,,image-text,,,,,,,,,,,,"AttributeError(""'NoneType' object has no attribute 'train'"")"
+MUL_IMAGE_GLAUCOMA_SMDG,core-img-cls-glaucoma-smdg,image,MULTICLASS,8299.0,4150.0,9.0,[],['fundus'],8.0,3.0,89.0,384.0,4.4,
+MUL_IMAGE_HUBMAP_HPA,,image-text,,,,,,,,,,,,"AttributeError(""'NoneType' object has no attribute 'train'"")"
+MUL_IMAGE_JUSTIN_INSTAGRAM,core-img-cls-justin-instagram,image,MULTICLASS,6879.0,3440.0,7.0,[],['display_picture_url'],6.0,5.0,283.0,384.0,2.7,
+MUL_IMAGE_PETFINDER,,image-text,,,,,,,,,,,,"AttributeError(""'NoneType' object has no attribute 'train'"")"
+MUL_IMAGE_ZOOSCAN_ZOOPLANKTON,core-img-cls-zooscan-zooplankton,image,MULTICLASS,10000.0,5000.0,29.0,[],['object_image'],28.0,10.0,209.0,384.0,6.2,
+REG_IMAGE_AMAZON_BEST_SELLER,core-img-reg-amazon-bestseller,image,REGRESSION,2325.0,1163.0,5.0,[],['photo_url'],4.0,0.0,0.0,384.0,2.5,
+REG_IMAGE_AMAZON_PACKAGES,,image-text,,,,,,,,,,,,"AttributeError(""'NoneType' object has no attribute 'train'"")"
+REG_IMAGE_HNM_FASHION,,image-text,,,,,,,,,,,,"AttributeError(""'NoneType' object has no attribute 'train'"")"
+REG_IMAGE_KHAADI_CLOTHES,,image-text,,,,,,,,,,,,"AttributeError(""'NoneType' object has no attribute 'train'"")"
+REG_IMAGE_LETTERBOXD_MOVIES,,image-text,,,,,,,,,,,,"AttributeError(""'NoneType' object has no attribute 'train'"")"
+REG_IMAGE_MANGO_MASS,core-img-reg-mango-mass,image,REGRESSION,364.0,182.0,3.0,[],['Fruit No'],2.0,0.0,0.0,384.0,2.0,
+REG_IMAGE_MKPHOTO_BOTS,core-img-reg-mkphoto-bots,image,REGRESSION,9165.0,4583.0,9.0,[],['image'],8.0,0.0,0.0,384.0,2.6,
+REG_IMAGE_PAINTING_PRICE,,image-text,,,,,,,,,,,,"AttributeError(""'NoneType' object has no attribute 'train'"")"
+BIN_TEXT_FAKE_JOB_POSTING,core-text-cls-fake-job-posting,text,BINARY,8483.0,4242.0,5.0,"['description', 'salary_range', 'title']",[],2.0,2.0,367.0,384.0,3.6,
+BIN_TEXT_JIGSAW_TOXICITY,core-text-cls-jigsaw-toxicity,text,BINARY,10000.0,5000.0,31.0,['comment_text'],[],30.0,2.0,604.0,384.0,6.4,
+BIN_TEXT_KICKSTARTER_FUNDING,core-text-cls-kickstarter-funding,text,BINARY,10000.0,5000.0,9.0,"['desc', 'keywords', 'name']",[],6.0,2.0,3196.0,384.0,10.6,
+MUL_TEXT_DATA_SCIENTIST_SALARY,core-text-cls-data-scientist-salary,text,MULTICLASS,10000.0,5000.0,6.0,"['experience', 'job_description', 'job_desig', 'key_skills', 'location']",[],1.0,6.0,786.0,384.0,3.6,
+MUL_TEXT_MICHELIN_RESTAURANTS,core-text-cls-michelin-restaurants,text,MULTICLASS,10000.0,5000.0,11.0,"['Address', 'Cuisine', 'Description', 'FacilitiesAndServices', 'Location', 'Name']",[],5.0,5.0,83.0,384.0,5.1,
+MUL_TEXT_PRODUCT_SENTIMENT,core-text-cls-product-sentiment,text,MULTICLASS,3394.0,1697.0,2.0,['Product_Description'],[],1.0,4.0,65.0,384.0,0.1,
+MUL_TEXT_SPOTIFY_GENRES,core-text-cls-spotify-genres,text,MULTICLASS,10000.0,5000.0,18.0,"['album_name', 'artists', 'track_name']",[],15.0,114.0,87.0,384.0,7.0,
+MUL_TEXT_US_ACCIDENTS,core-text-cls-us-accidents,text,MULTICLASS,10000.0,5000.0,44.0,"['Airport_Code', 'City', 'County', 'Description', 'Street', 'Zipcode']",[],38.0,4.0,87.0,384.0,7.6,
+MUL_TEXT_WINE_REVIEW,core-text-cls-wine-review,text,MULTICLASS,10000.0,5000.0,5.0,"['description', 'province']",[],3.0,30.0,80.0,384.0,5.6,
+MUL_TEXT_WOMEN_CLOTHING_REVIEW,core-text-cls-women-clothing-review,text,MULTICLASS,10000.0,5000.0,10.0,"['Review Text', 'Title']",[],8.0,5.0,366.0,384.0,3.8,
+REG_TEXT_BABIES_PRICES,core-text-reg-babies-prices,text,REGRESSION,3390.0,1695.0,12.0,"['colors', 'company_free', 'company_struct', 'title']",[],8.0,0.0,0.0,384.0,2.4,
+REG_TEXT_BOOK_PRICE,core-text-reg-book-price,text,REGRESSION,3326.0,1663.0,8.0,"['Author', 'Edition', 'Genre', 'Synopsis', 'Title']",[],3.0,0.0,0.0,384.0,2.7,
+REG_TEXT_BOOK_READABILITY,core-text-reg-book-readability,text,REGRESSION,3149.0,1575.0,30.0,"['Anthology', 'Author', 'British Words', 'Excerpt', 'Title', 'URL']",[],24.0,0.0,0.0,384.0,3.8,
+REG_TEXT_MERCARI_MARKETPLACE,core-text-reg-mercari-marketplace,text,REGRESSION,10000.0,5000.0,9.0,"['brand_name', 'cat2', 'cat3', 'category_name', 'item_description', 'name']",[],3.0,0.0,0.0,384.0,8.4,
+REG_TEXT_MONTGOMERY_SALARIES,core-text-reg-montgomery-salaries,text,REGRESSION,6152.0,3076.0,11.0,"['division', 'employee_position_title', 'full_name']",[],8.0,0.0,0.0,384.0,3.0,
+REG_TEXT_SCIMAGOJR_IMPACT,core-text-reg-scimagojr-impact,text,REGRESSION,10000.0,5000.0,22.0,"['Areas', 'Categories', 'Citations / Doc  (2years)', 'Country', 'Coverage', 'Issn', 'Publisher', 'Ref  / Doc ', 'SJR', 'Title']",[],12.0,0.0,0.0,384.0,5.3,
+REG_TEXT_ROTTEN_TOMATOES,core-text-reg-rotten-tomatoes,text,REGRESSION,4772.0,2386.0,15.0,"['Actors', 'Cast', 'Country', 'Creator', 'Description', 'Director', 'Filming Locations', 'Genre', 'Language', 'Name', 'RatingCount', 'Release Date', 'ReviewCount']",[],2.0,0.0,0.0,384.0,4.3,
+REG_TEXT_VANCOUVER_SALARIES,core-text-reg-vancouver-salaries,text,REGRESSION,10000.0,5000.0,5.0,"['name', 'title']",[],3.0,0.0,0.0,384.0,2.5,
+REG_TEXT_VIDEO_GAMES_SALES,core-text-reg-video-games-sales,text,REGRESSION,10000.0,5000.0,5.0,"['Name', 'Publisher']",[],3.0,0.0,0.0,384.0,2.6,
+REG_TEXT_ZOMATO_RESTAURANTS,core-text-reg-zomato-restaurants,text,REGRESSION,10000.0,5000.0,15.0,"['address', 'cuisines', 'dish_liked', 'menu_item', 'name', 'phone', 'reviews_list']",[],8.0,0.0,0.0,384.0,11.4,

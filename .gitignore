@@ -1,0 +1,17 @@
+.venv/
+data/
+__pycache__/
+*.pyc
+.DS_Store
+api_keys.local
+.env
+TALKTRACK.md
+cache/
+*.local.md
+TALKTRACK*
+
+# local-only pilots and logs
+results/runs_localtest.csv
+results/pilot_local.csv
+pilot_local.py
+run_*.log
